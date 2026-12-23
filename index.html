@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#76bff7">
+<title>周鸿 Zhou Hong ｜ AI Agent 与全栈应用开发</title>
+<meta name="description" content="周鸿的个人作品集。探索深空当铺 AI Agent、流光笔记、企业项目，以及从建模到 3D 打印的创作过程。">
+<meta property="og:title" content="周鸿 Zhou Hong ｜ AI Agent 与全栈应用开发">
+<meta property="og:description" content="体验 Agent 的一次决策，查看文档引用和执行记录，再到 3D 工坊转一转。">
+<meta property="og:image" content="https://zhouzhouman.github.io/media/day.webp">
+<link rel="icon" type="image/svg+xml" href="/helmet.svg">
+<link rel="preload" as="font" href="/media/fusion.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/media/day.webp">
+<script>try {if(localStorage.getItem('zh-theme')==='night')document.documentElement.dataset.theme='night'}catch(e){}</script>
+  <script type="module" crossorigin src="/assets/index-CVLEm8O5.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-QL3QjImU.css">
+</head>
+<body>
+<a class="skip" href="#projects">跳到作品</a>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="gh" viewBox="0 0 24 24"><path d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.58.1.79-.25.79-.56v-2.2c-3.23.7-3.91-1.36-3.91-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.07 11.07 0 0 1 5.84 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7z"/></symbol>
+<symbol id="download" viewBox="0 0 20 20"><path d="M9 1h2v10h2V9h2v3h-2v2h-2v2H9v-2H7v-2H5V9h2v2h2zM2 14h2v3h12v-3h2v5H2z"/></symbol>
+<symbol id="go" viewBox="0 0 16 16"><path d="M4 2h10v10h-2V6h-2v2H8v2H6v2H4v2H2v-2h2v-2h2V8h2V6h2V4H4z"/></symbol>
+<symbol id="moon" viewBox="0 0 20 20"><path fill="currentColor" d="M7 1h5v2h-2v2H9v4h2v2h2v1h4v-2h2v4h-2v2h-2v2h-3v1H7v-1H5v-2H3v-2H1V7h2V5h2V3h2zM15 2h2v2h2v1h-2v2h-2V5h-2V4h2z"/></symbol>
+<symbol id="sun" viewBox="0 0 20 20"><path d="M9 0h2v3H9zM9 17h2v3H9zM0 9h3v2H0zM17 9h3v2h-3zM2 2h3v3H2zM15 2h3v3h-3zM2 15h3v3H2zM15 15h3v3h-3zM8 5h4v1h2v2h1v4h-1v2h-2v1H8v-1H6v-2H5V8h1V6h2z"/></symbol>
+<symbol id="mail" viewBox="0 0 20 16"><path fill-rule="evenodd" d="M0 0h20v16H0zm2 2v1h2v2h3v2h2v1h2V7h2V5h3V3h2V2zm0 4v8h16V6h-2v2h-3v2H7V8H4V6z"/></symbol>
+</svg>
+<header><div class="wrap topbar">
+<a href="#home" class="brand" aria-label="周鸿，返回首页"><img src="/helmet.svg" alt="" width="41" height="41"><span>Zhou Hong</span></a>
+<nav id="nav" aria-label="主导航"><a class="current" href="#home">首页</a><a href="#projects">项目作品</a><a href="#studio">3D 工坊</a><a href="#about">关于我</a></nav>
+<div class="tools">
+<a class="ic" aria-label="访问周鸿的 GitHub" title="GitHub" href="https://github.com/zhouzhouman" target="_blank" rel="noopener noreferrer"><svg><use href="#gh"/></svg></a>
+<button class="ic" id="theme" aria-label="切换到夜间模式"><svg><use href="#moon"/></svg></button>
+<button class="ic" id="menu" aria-label="打开菜单" aria-controls="nav" aria-expanded="false"><i></i></button>
+</div>
+</div></header>
+<main>
+<section id="home" class="hero">
+<div id="scene">
+<img class="light" fetchpriority="high" src="/media/day.webp" alt="">
+<img class="dark" fetchpriority="low" src="/media/night.webp" alt="">
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="pilot" aria-label="和宇航员打招呼" title="和宇航员打招呼"><span aria-hidden="true">♥</span></button>
+</div>
+<div class="wrap intro">
+<div class="status"><i></i>正在寻找开发机会</div>
+<h1>Hi, 我是周鸿<b aria-hidden="true"></b></h1>
+<p>AI Agent 开发者 <em>/</em> AI 全栈工程师</p>
+<div class="actions">
+<a class="btn primary" href="#projects"><svg viewBox="0 0 14 16"><path d="M1 1h3v2h3v2h3v2h3v2h-3v2H7v2H4v2H1z"/></svg>探索项目</a>
+<a class="btn" href="/resume.pdf" download="周鸿-AI应用开发.pdf"><svg><use href="#download"/></svg>下载简历</a>
+</div>
+</div>
+</section>
+<section id="projects" class="wrap block">
+<div class="sectionbar">
+<h2><svg viewBox="0 0 26 22" aria-hidden="true"><path fill="#172941" d="M1 2h10v2h3v1h10v5h2v4h-1v4h-1v3H0V2z"/><path fill="#ff9936" d="M2 4h8v2h3v1h9v3H5v3H3v4H2z"/><path fill="#fff4ce" d="M5 8h16v2H5z"/><path fill="#ffcf4e" d="M6 12h18v2h-1v4h-1v1H4v-3h1v-3h1z"/><path fill="#fff29c" d="M7 12h15v1H7z"/></svg>精选项目</h2>
+<div id="filter" class="switches" role="group" aria-label="项目类型"><button data-filter="all" aria-pressed="true">全部</button><button data-filter="ai" aria-pressed="false">AI 应用</button><button data-filter="business" aria-pressed="false">企业项目</button><button data-filter="campus" aria-pressed="false">校园项目</button></div>
+</div>
+<div id="cards"></div>
+</section>
+<section id="studio" class="wrap block">
+<div class="sectionbar"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#172941" d="M10 0h4v1h3v2h3v1h3v15h-3v1h-3v2h-3v2h-4v-2H7v-2H4v-1H1V4h3V3h3V1h3z"/><path fill="#b1e6ff" d="M5 6l7-4 7 4-7 4z"/><path fill="#4d8fe5" d="M3 8l8 4v9l-8-4z"/><path fill="#80cafa" d="M13 12l8-4v9l-8 4z"/></svg>3D 工坊</h2></div>
+<div class="workshop frame">
+<div id="viewport" tabindex="0" role="group" aria-label="鲸尾女仆三维视图，可拖动旋转，或按方向键旋转，按 Home 复位">
+<div id="render"></div>
+<img id="printed" alt="鲸尾女仆的打印实拍" hidden>
+<span id="mode">WEBGL / 01</span>
+<button id="reset" title="恢复初始视角" aria-label="恢复初始视角">↺</button>
+<div id="hint">拖动旋转 · 方向键微调</div>
+</div>
+<div class="studioText">
+<small>WHALE MAID</small>
+<h3>鲸尾女仆</h3>
+<p>我把角色从屏幕搬到了桌面上。转到侧面，可以看见发梢、裙摆和鲸尾之间留出的空间。切到实物照片，再看看这些细节打印出来的样子。</p>
+<div id="modelButtons" class="switches" role="group" aria-label="切换模型与实拍">
+<button aria-pressed="true">彩色模型</button><button aria-pressed="false">线框</button><button aria-pressed="false">白模</button><button aria-pressed="false">正面实拍</button><button aria-pressed="false">侧面实拍</button>
+</div>
+</div></div>
+</section>
+<section id="about" class="wrap block">
+<div class="sectionbar"><h2><img src="/helmet.svg" alt="">关于我</h2></div>
+<div class="bio">
+<div><h3>周鸿 <small>ZHOU HONG</small></h3>
+<p>我在东莞理工学院读计算机科学与技术，预计 2028 年毕业。我做过门店订单系统和微信商城，也喜欢用 3D 打印把自己的模型做成实物。</p>
+<p>我关注 AI 应用的可靠性。在深空当铺里，Agent 每走一步都要回读状态。在流光笔记里，用户能查到引文出处，看到哪些引用还需要核实。</p>
+<p class="awards">第十六届蓝桥杯 C/C++ 程序设计广东省二等奖<br>大学英语四级（CET-4）</p>
+</div>
+<div class="contact frame">
+<h3>联系我</h3>
+<a href="mailto:13215229365@163.com" class="email">13215229365@163.com <svg><use href="#go"/></svg></a>
+<div class="actions"><button id="copy" class="btn primary"><svg><use href="#mail"/></svg><span aria-live="polite">复制邮箱</span></button>
+<a href="https://github.com/zhouzhouman" target="_blank" rel="noopener noreferrer" class="btn"><svg><use href="#gh"/></svg>GitHub</a></div>
+</div></div></section>
+</main>
+<footer class="wrap"><span>© 2026 周鸿</span><a href="#home">回到顶部 ↑</a></footer>
+<dialog id="project" aria-labelledby="dialog-title"><div class="dialogbar"><span></span><button aria-label="关闭详情" id="close">×</button></div><div id="detail"></div></dialog>
+</body></html>
+
